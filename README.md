@@ -50,17 +50,17 @@ int main(void)
 
 | Week | Dates | Main topics |
 | --- | --- | --- |
-| 1 | Nov 16 - Nov 22 | Pro Git ch. 1-2, Git-tutorial.pdf, installing and configuring Git |
-| 2 | Nov 23 - Nov 29 | Git Handbook, GitHub flow, Hello World guide, branching |
-| 3 | Nov 30 - Dec 6 | Forking, Be Social, Mastering Issues, Mastering Markdown |
-| 4 | Dec 7 - Dec 17 | Documenting projects, GitHub Pages, releases and Zenodo |
+| 1 | Nov 16 - Nov 22 | Git basics: Pro Git ch. 1, Git-tutorial part 1, installing and configuring Git, init, add, commit, diff, log |
+| 2 | Nov 23 - Nov 29 | Branches and remotes: Pro Git ch. 2-3, Git-tutorial part 2, undoing changes, clone and pull, merges, a merge conflict, tags, .gitignore, stash |
+| 3 | Nov 30 - Dec 6 | Working together on GitHub: Pro Git ch. 5-6, GitHub flow, Hello World, Git Handbook, Forking Projects, Be Social |
+| 4 | Dec 7 - Dec 17 | Project management and publishing: Mastering Issues, Mastering Markdown, Documenting your projects, GitHub Pages, Making Your Code Citable (releases and Zenodo) |
 
 ### Progress
 
-- [x] Hello World guide
-- [x] Forking guide
-- [x] Issues and Markdown guides
-- [x] Documentation (this README and the wiki)
+- [x] Week 1: Git basics
+- [x] Week 2: branches and remotes
+- [x] Week 3: GitHub flow, Hello World, Git Handbook, Forking and Be Social guides
+- [x] Week 4: Issues, Markdown, Documentation (this README and the wiki), GitHub Pages and Making Your Code Citable guides
 
 ~~This README was only two lines long.~~ :tada:
 
