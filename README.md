@@ -1,4 +1,5 @@
 # hello-world
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25293305.svg)](https://doi.org/10.5281/zenodo.25293305)
 
 My first GitHub repository, created during my graduation internship on **Git and GitHub**
 (Achraf Bensaid, class CS 2, Hubei University of Technology).
